@@ -428,4 +428,5 @@ export function BackgroundControls({ project }) {
       </div>
     </div>
   );
+  
 }

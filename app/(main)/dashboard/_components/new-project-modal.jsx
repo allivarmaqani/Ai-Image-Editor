@@ -84,6 +84,7 @@ export function NewProjectModal({ isOpen, onClose }) {
       const uploadResponse = await fetch("/api/imagekit/upload", {
         method: "POST",
         body: formData,
+        
       });
 
       const uploadData = await uploadResponse.json();
@@ -283,4 +284,5 @@ export function NewProjectModal({ isOpen, onClose }) {
       />
     </>
   );
+
 }
