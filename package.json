@@ -25,7 +25,7 @@
     "clsx": "^2.1.1",
     "convex": "^1.24.8",
     "date-fns": "^4.1.0",
-    "fabric": "^6.7.0",
+    "fabric": "^7.1.0",
     "imagekit": "^6.0.0",
     "lucide-react": "^0.516.0",
     "next": "15.3.3",
